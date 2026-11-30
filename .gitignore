@@ -1,0 +1,17 @@
+# 数据（约 0.7 GB，按 1-数据拉取.ipynb 重新生成）
+data/
+*.parquet
+*.csv
+*.pkl
+
+# 研报 PDF（版权归原作者，不上传）
+研报/
+*.pdf
+
+# 草稿
+README-骨架.md
+
+# 系统与缓存
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
